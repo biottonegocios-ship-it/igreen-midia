@@ -266,3 +266,7 @@ Regra para as próximas tarefas: antes de publicar, rodar git pull e conferir se
 | 30/11 | "Mande para o síndico do seu prédio" → piscina, bombas de água, elevador e garagem · crédito solar na conta do condomínio, sem obra, Bahia 10% · Comente SÍNDICO no carrossel de hoje · pilar 3 | Story (s_2026-11-30_condominio.jpg) | 17903311116679706 | — |
 
 30/11: Story sem adesivo interativo (não precisa de app). Amanhã 01/12 (terça): Reels 10 "Vai viajar nas festas?" (outra tarefa, ECONOMIA) + Story de apoio "Antes de fechar a porta: 3 coisas". Quarta 02/12: a semana 02–08/12 ainda não está na linha editorial — a tarefa de quarta cria a próxima semana (incluir os Reels de sex 04 e ter 08).
+
+| 01/12 | "Vai viajar nas festas?" → "Antes de fechar a porta, faça 3 coisas:" 1. tire da tomada o que fica em stand-by · 2. apague as luzes (só uma no timer, se precisar) · 3. ar desligado e cortinas fechadas · e pra pagar menos o ano todo: crédito solar na sua conta, sem obra, sem taxa de adesão, Bahia 10% · Comente ECONOMIA no Reels de hoje · pilar 2 → 3 | Story de apoio ao Reels 10 (stories/s_2026-12-01_viagem.jpg; terça = só Story, Reels publicado por outra tarefa) | 17915619801589322 | 0 (Windsor sem comentários em 30/11–01/12) |
+
+01/12: Story sem adesivo interativo (não precisa de app). Amanhã 02/12 (quarta): a semana 02–08/12 ainda não está na linha editorial — a tarefa de quarta cria a próxima semana (tema fim de ano/verão; incluir roteiros novos dos Reels de sex 04 e ter 08). Calendário automático vai até 23/12.
